@@ -1,3 +1,4 @@
 Welcome to the jxa-choco wiki!
 
-[[パス関連]]
+- [[パス関連]]
+- [[標準ストリーム]]
