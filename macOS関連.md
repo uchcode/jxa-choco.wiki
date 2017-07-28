@@ -5,7 +5,7 @@ ObjC.import('Cocoa')
 path = '~/Document/example.txt'
 type = 'public.text'
 p = $(path).stringByStandardizingPath
-u = $.NSURL.alloc.initFileURLWithPath(p)
+u = $.NSURL.fileURLWithPath(p)
 v = $()
 k = $.NSURLTypeIdentifierKey
 e = $()
