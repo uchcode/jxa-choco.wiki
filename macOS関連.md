@@ -17,3 +17,13 @@ if (!e.isNil()) {
 }
 $.NSWorkspace.sharedWorkspace.typeConformsToType(v,type)
 ```
+
+## NSString NSData 変換
+
+```js
+contents = 'Think different.'
+encoding = $.NSUTF8StringEncoding
+
+data = $(contents).dataUsingEncoding(encoding)
+text = $.NSString.alloc.initWithDataEncoding(data,encoding)
+```
